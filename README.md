@@ -24,8 +24,6 @@
 |:---:|:---:|:---:|:---:|:---:|
 | **99.09%** | **2.71M** | **0.91%** | **18.31%** | **F001** |
 
-<img src="screenshots/01_home.png" alt="Home dashboard" width="95%"/>
-
 </div>
 
 ---
@@ -107,17 +105,6 @@ F003  █████████████████▍   17.41%  ← lowes
 | 📅 **Monthly Production Analysis** | Peak, highest growth, largest decline, with factory and product comparisons |
 | 🧭 **Production Drilldown** | Factory × product monthly contribution with biggest movers |
 
-<table>
-  <tr>
-    <td align="center"><b>Factory Details</b><br/><img src="screenshots/02_factory_details.png" width="100%"/></td>
-    <td align="center"><b>Monthly Analysis</b><br/><img src="screenshots/03_monthly_analysis.png" width="100%"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Factory Tooltip</b><br/><img src="screenshots/04_tooltip.png" width="60%"/></td>
-    <td align="center"><b>Production Drilldown</b><br/><img src="screenshots/05_drilldown.png" width="100%"/></td>
-  </tr>
-</table>
-
 ## 🛠️ Tech Stack
 
 | Layer | Tools |
@@ -166,12 +153,6 @@ manufacturing-efficiency-analysis/
 │   └── Manufacturing_Data.csv
 ├── 📂 report/
 │   └── Manufacturing_Efficiency_Analysis.pbix
-├── 📂 screenshots/
-│   ├── 01_home.png
-│   ├── 02_factory_details.png
-│   ├── 03_monthly_analysis.png
-│   ├── 04_tooltip.png
-│   └── 05_drilldown.png
 └── 📄 README.md
 ```
 
