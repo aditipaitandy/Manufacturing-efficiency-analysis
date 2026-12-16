@@ -1,28 +1,25 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Manufacturing%20Efficiency%20Analysis&fontSize=40&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Production%20Intelligence%20%7C%20Factory%20Benchmarking%20%7C%202023-2024&descAlignY=58&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B1628&height=220&section=header&text=Manufacturing%20Efficiency%20Analysis&fontSize=38&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Production%20Intelligence%20%7C%20Factory%20Benchmarking%20%7C%202023-2024&descAlignY=60&descSize=15" width="100%" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=4A9AE8&center=true&vCenter=true&width=700&lines=5+factories.+2.71M+units.+1%2C000+production+runs.;Yield+is+uniform.+Downtime+is+the+real+lever.;Insights+that+recommend%2C+not+just+describe." alt="Typing animation"/></a>
+# MANUFACTURING EFFICIENCY ANALYSIS
+
+### Turning Production Data into Operational Intelligence
+
+An interactive Power BI project exploring manufacturing efficiency, factory performance, production trends and operational improvement opportunities.
 
 <br/>
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-4A9AE8?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/Power_Query-1F2F4A?style=for-the-badge)
-![Pages](https://img.shields.io/badge/Report_Pages-5-82947E?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Complete-2EA44F?style=for-the-badge)
+[![Power BI](https://img.shields.io/badge/POWER%20BI-Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
+[![DAX](https://img.shields.io/badge/DAX-Calculations-2471A3?style=for-the-badge)](https://learn.microsoft.com/en-us/dax/)
+[![Power Query](https://img.shields.io/badge/POWER%20QUERY-Data%20Transformation-287A73?style=for-the-badge)](https://learn.microsoft.com/en-us/power-query/)
+![Pages](https://img.shields.io/badge/REPORT%20PAGES-5-526D82?style=for-the-badge)
+![Status](https://img.shields.io/badge/PROJECT-COMPLETE-347A65?style=for-the-badge)
 
-**[Overview](#-project-overview) · [Findings](#-key-findings) · [Pages](#-report-pages) · [DAX](#-dax-measures) · [Run it](#-how-to-use)**
+<br/>
 
-</div>
-
----
-
-<div align="center">
-
-| ⚙️ Efficiency | 📦 Total Units | ❌ Defect Rate | ⏱️ Downtime | 🏆 Top Factory |
-|:---:|:---:|:---:|:---:|:---:|
-| **99.09%** | **2.71M** | **0.91%** | **18.31%** | **F001** |
+[Overview](#-project-overview) · [Insights](#-key-business-insights) · [Report Pages](#-report-pages) · [Technical Details](#-technical-implementation) · [About Me](#-about-me)
 
 </div>
 
@@ -30,172 +27,312 @@
 
 ## 📌 Project Overview
 
-A manufacturer runs **five factories (F001–F005)** producing **five product lines** (Component, Gadget, Machine, Tool, Widget). This interactive Power BI report benchmarks them on efficiency, defect rate, downtime and monthly production, then closes every page with a takeaway leadership can act on.
+Manufacturing performance is not determined by production volume alone. Understanding efficiency, defects, downtime and factory-level variations is essential for identifying operational bottlenecks.
 
-> 💡 **Design goal:** a dashboard that *recommends*, not one that only describes.
+This project analyzes **1,000 production runs across five factories and five product categories**, using Power BI to transform manufacturing data into an interactive performance-monitoring and decision-support dashboard.
+
+**Project Objectives**
+
+- Evaluate production efficiency and quality performance.
+- Benchmark operational performance across factories.
+- Identify production trends, peaks and declines.
+- Investigate downtime and potential improvement opportunities.
+- Translate analytical findings into actionable business recommendations.
+
+> **Project Philosophy:** Move beyond reporting numbers and identify where operational improvements can create measurable value.
+
+## 📊 Executive Performance Snapshot
+
+| Performance Indicator | Result |
+|:---|---:|
+| Total Production | **2.71M units** |
+| Overall Efficiency | **99.09%** |
+| Defect Rate | **0.91%** |
+| Downtime Indicator | **18.31%** |
+| Factories Analyzed | **5** |
+| Production Runs | **1,000** |
+| Analysis Period | **2023–2024** |
 
 ## ❓ Business Questions
 
-| # | Question |
-|---|---|
-| 1 | What is overall efficiency, defect rate and downtime %? |
-| 2 | Which factory is most efficient, and is the gap meaningful? |
-| 3 | Which factory loses the most time to downtime, and what is that worth in units? |
-| 4 | How do efficiency and defects vary across factory × product? |
-| 5 | What drove the mid-2024 surge and the November drop? |
+1. What are the overall efficiency, defect rate and downtime indicators?
+2. Which factory performs best in terms of efficiency?
+3. Which factory records the highest downtime?
+4. How do efficiency and defects vary across factories and product categories?
+5. What contributed to the production surge in July 2024 and the decline in November 2024?
 
-## 📊 Key Findings
+## 🔍 Key Business Insights
 
-| | Insight |
-|---|---|
-| ⚙️ **Primary lever** | Efficiency is uniformly high (99.05%–99.14%, a 0.09-point spread), so F001's lead is marginal. **Downtime (18.31%) is the real operational driver.** |
-| 🎯 **Opportunity** | Bringing F002 downtime (18.84%) down to the network average recovers **~3,947 units**. |
-| 🔍 **Quality watchlist** | F003 has the highest defect rate (0.95%) with the lowest downtime (17.41%), which may indicate a speed-vs-quality trade-off worth investigating. |
-| 📈 **Mid-2024 step-up** | Production roughly doubled Jun → Jul 2024 (peak **168,237 units**, **+97.73%**), stayed elevated, then fell **−36.93%** in Nov. |
+### 01. Consistently High Manufacturing Efficiency
 
-**Downtime by factory**
+Factory efficiency ranges from **99.05% to 99.14%**, representing a difference of only 0.09 percentage points.
 
-```text
-F002  ██████████████████▉  18.84%  ← highest
-F004  ██████████████████▋  18.70%
-F005  ██████████████████▋  18.69%
-F001  █████████████████▊   17.85%
-F003  █████████████████▍   17.41%  ← lowest
-```
+F001 ranks first, but the difference between factories is marginal.
 
-<details>
-<summary><b>🏆 Factory Scorecard</b> (click to expand)</summary>
+**Business takeaway:** Management should investigate operational factors beyond efficiency rankings when identifying improvement opportunities.
 
-<br/>
+### 02. Downtime Is an Important Improvement Opportunity
+
+F002 records the highest downtime indicator at **18.84%**, while F003 records the lowest at **17.41%**.
+
+Reducing F002 downtime towards the network average could potentially recover approximately **3,947 units**, based on the project's recovery calculation.
+
+**Business takeaway:** F002 deserves attention for downtime-reduction initiatives.
+
+### 03. Quality Performance Requires Attention
+
+F003 has the highest defect rate at **0.95%**, despite recording the lowest downtime.
+
+This creates an opportunity to investigate whether production processes, machine settings or quality-control practices differ across factories.
+
+### 04. July 2024 Production Surge
+
+Production increased by **97.73%** between June and July 2024, reaching a monthly peak of **168,237 units**.
+
+Key contributors:
+
+- F002 recorded the largest factory-level increase: **+30,639 units**.
+- Gadget recorded the largest product-level increase: **+31,728 units**.
+- F002 × Widget was the largest individual contributor: **+15,862 units**.
+
+### 05. November 2024 Production Decline
+
+Production declined by **36.93%** compared with the previous month.
+
+Key contributors:
+
+- F005 recorded the largest factory-level decline: **−22,940 units**.
+- Gadget recorded the largest product-level decline: **−20,132 units**.
+- F003 × Gadget was the largest individual decline: **−12,620 units**.
+
+**Management recommendation:** Investigate factory-level capacity, product demand and machine availability to understand the changes in production volume.
+
+## 🏭 Factory Performance Scorecard
 
 | Rank | Factory | Efficiency | Defect Rate | Downtime | Total Units |
-|:---:|:---:|:---:|:---:|:---:|---:|
+|:---:|:---:|---:|---:|---:|---:|
 | 🥇 1 | F001 | 99.14% | 0.86% | 17.85% | 547,157 |
 | 🥈 2 | F004 | 99.13% | 0.87% | 18.70% | 507,588 |
 | 🥉 3 | F005 | 99.08% | 0.92% | 18.69% | 530,148 |
 | 4 | F002 | 99.06% | 0.94% | 18.84% | 601,924 |
 | 5 | F003 | 99.05% | 0.95% | 17.41% | 525,082 |
 
-</details>
-
-<details>
-<summary><b>🔬 Surge and decline breakdown</b> (click to expand)</summary>
-
-<br/>
-
-**July 2024: production surge**
-- F002 led factory growth: **+30,639 units**
-- Gadget led product growth: **+31,728 units**
-- F002 × Widget was the largest single contributor: **+15,862 units**
-
-**November 2024: production decline**
-- F005 had the biggest factory drop: **−22,940 units**
-- Gadget had the biggest product drop: **−20,132 units**
-- F003 × Gadget was the largest individual decline: **−12,620 units**
-
-</details>
+**Key observation:** F002 produces the highest volume but also records the highest downtime indicator. F001 demonstrates the strongest efficiency and quality performance.
 
 ## 🗂️ Report Pages
 
-| Page | What it does |
+The Power BI report contains five interconnected analytical pages.
+
+| Report Page | Description |
 |---|---|
-| 🏠 **Home** | KPI cards, efficiency benchmark, downtime by factory, factory × product matrix, growth trend, scorecard, insight boxes |
-| 🔎 **Factory Details** *(drill-through)* | Right-click a factory to see product-wise efficiency, defect rate and monthly trend |
-| 💬 **Factory Tooltip** | Hover snapshot: units, defect rate, efficiency, downtime |
-| 📅 **Monthly Production Analysis** | Peak, highest growth, largest decline, with factory and product comparisons |
-| 🧭 **Production Drilldown** | Factory × product monthly contribution with biggest movers |
+| 🏠 **Home Dashboard** | Executive KPIs, factory benchmarking, production trends, factory-product matrix and business takeaways. |
+| 🔎 **Factory Details** | Interactive drill-through analysis of factory-level efficiency, defects and production trends. |
+| 💬 **Factory Tooltip** | Contextual performance snapshot displayed when hovering over factory visuals. |
+| 📅 **Monthly Production Analysis** | Monthly production movements, growth, production peaks and major declines. |
+| 🧭 **Production Drilldown** | Factory-product contribution analysis and identification of the biggest production movers. |
 
-## 🛠️ Tech Stack
+### Interactive Features
 
-| Layer | Tools |
-|---|---|
-| Modelling & visuals | Power BI Desktop: drill-through, tooltip pages, slicers, reset-filter bookmark |
-| Data prep | Power Query |
-| Calculations | DAX: `SUMX`, `DIVIDE`, `RANKX`, `PREVIOUSMONTH`, dynamic text measures |
+- Dynamic report slicers.
+- Factory-level drill-through navigation.
+- Custom report-page tooltips.
+- Reset-filter bookmark.
+- Interactive factory and product comparisons.
+- Dynamic DAX-based insights.
 
-## 🧮 DAX Measures
+## 🛠️ Technical Implementation
 
-> ⚠️ Replace the column names below with the ones in your model before publishing.
+| Layer | Technology | Application |
+|---|---|---|
+| Data Source | CSV | Manufacturing production records |
+| Data Transformation | Power Query | Data cleaning and preparation |
+| Data Modelling | Power BI | Analytical data structure |
+| Calculations | DAX | KPIs, rankings and time intelligence |
+| Visualization | Power BI Desktop | Interactive dashboards |
+| Navigation | Bookmarks & Drill-through | Interactive report experience |
+
+### DAX Concepts Applied
+
+- `SUMX()` – Row-level calculations.
+- `DIVIDE()` – Safe ratio calculations.
+- `RANKX()` – Factory performance ranking.
+- `CALCULATE()` – Context-based calculations.
+- `PREVIOUSMONTH()` – Previous-month comparisons.
+- Dynamic text measures – Context-aware business insights.
 
 <details>
-<summary><b>Show measures</b></summary>
+<summary><strong>📐 View Sample DAX Measures</strong></summary>
 
-```DAX
--- Core KPIs
-Total Units   = SUM ( Manufacturing[UnitsProduced] )
-Total Defects = SUM ( Manufacturing[Defects] )
-Defect Rate   = DIVIDE ( [Total Defects], [Total Units] )
+```dax
+Total Units =
+SUM(Production[UnitsProduced])
 
--- Efficiency and downtime (use your exact definitions)
-Efficiency %  = DIVIDE ( [Good Units], [Total Units] )
-Downtime %    = DIVIDE ( SUM ( Manufacturing[DowntimeHours] ), SUM ( Manufacturing[ScheduledHours] ) )
+Total Defects =
+SUM(Production[DefectiveUnits])
 
--- Ranking
-Efficiency Rank = RANKX ( ALL ( Manufacturing[FactoryID] ), [Efficiency %], , DESC )
+Good Units =
+SUMX(
+    Production,
+    Production[UnitsProduced] -
+    Production[DefectiveUnits]
+)
 
--- Month-over-month
-Prev Month Units = CALCULATE ( [Total Units], PREVIOUSMONTH ( 'Date'[Date] ) )
-MoM Growth %     = DIVIDE ( [Total Units] - [Prev Month Units], [Prev Month Units] )
+Efficiency % =
+DIVIDE(
+    [Good Units],
+    [Total Units]
+)
+
+Defect Rate =
+DIVIDE(
+    [Total Defects],
+    [Total Units]
+)
+
+Efficiency Rank =
+RANKX(
+    ALL(Production[FactoryID]),
+    [Efficiency %],
+    ,
+    DESC
+)
+
+Previous Month Units =
+CALCULATE(
+    [Total Units],
+    PREVIOUSMONTH('DateTable'[Date])
+)
+
+MoM Growth % =
+DIVIDE(
+    [Total Units] - [Previous Month Units],
+    [Previous Month Units]
+)
 ```
 
-</details>
+**Metric Definitions**
 
-**Definitions**
-- **Efficiency %:** _add one line explaining exactly how it is calculated._
-- **Downtime %:** downtime hours ÷ scheduled hours
-- **Defect Rate:** total defects ÷ total units
+- **Efficiency:** Good Units ÷ Total Units × 100.
+- **Defect Rate:** Total Defects ÷ Total Units × 100.
+- **Downtime:** Use the exact calculation implemented in the report.
+
+*Note: The source dataset does not contain scheduled-hours data. The downtime calculation should therefore be interpreted according to the actual measure implemented in the PBIX file.*
+
+</details>
 
 ## 📁 Repository Structure
 
 ```text
 manufacturing-efficiency-analysis/
-├── 📂 data/
+│
+├── data/
 │   └── Manufacturing_Data.csv
-├── 📂 report/
+│
+├── report/
 │   └── Manufacturing_Efficiency_Analysis.pbix
-└── 📄 README.md
+│
+└── README.md
 ```
 
-## 🚀 How to Use
+## 📈 Dataset Information
+
+**Dataset:** `Manufacturing_Data.csv`
+
+| Attribute | Description |
+|---|---|
+| Records | 1,000 production runs |
+| Factories | F001–F005 |
+| Product Categories | Component, Gadget, Machine, Tool, Widget |
+| Date Range | January 2023 – December 2024 |
+| Missing Values | 0 |
+| Duplicate Records | 0 |
+
+**Important Fields**
+
+- `FactoryID`
+- `Product`
+- `ProductionDate`
+- `UnitsProduced`
+- `DefectiveUnits`
+- `DowntimeHours`
+
+## 🚀 How to Run the Project
+
+**Prerequisite:** Power BI Desktop.
+
+Clone the repository:
 
 ```bash
 git clone https://github.com/aditipaitandy/manufacturing-efficiency-analysis.git
 ```
 
-1. Open `report/Manufacturing_Efficiency_Analysis.pbix` in **Power BI Desktop**.
-2. If prompted, point the data source to `data/Manufacturing_Data.csv` (*Transform data → Data source settings*).
-3. Use the **Year, Product, FactoryID and Scheduled Hours** slicers, or right-click a factory in the scorecard → **Drill through → Factory Details**.
+1. Open the cloned repository.
+2. Navigate to the `report` folder.
+3. Open `Manufacturing_Efficiency_Analysis.pbix` using Power BI Desktop.
+4. If required, update the CSV source path through Data Source Settings.
+5. Refresh the dataset.
+6. Explore the dashboard using slicers, tooltips and drill-through navigation.
 
-## 📈 Dataset
+## ⚠️ Limitations & Future Improvements
 
-- **File:** `Manufacturing_Data.csv`, 1,000 production runs
-- **Scope:** 5 factories × 5 products, Jan 2023 – Dec 2024
-- **Fields:** FactoryID, Product, date, units produced, defects, scheduled hours, downtime _(adjust to your columns)_
+**Current Limitations**
 
-## ⚠️ Notes and Limitations
+- Factory efficiency differences are relatively small, so rankings should be interpreted carefully.
+- Shift-level and machine-level information is unavailable.
+- The possible speed-versus-quality relationship requires further investigation.
+- Production trends alone cannot establish the causes of monthly changes.
 
-- Efficiency gaps between factories are tiny (0.09 points), so rankings are indicative, not conclusive.
-- Monthly Analysis and Drilldown focus on the biggest surge/decline months (Jun, Jul, Oct, Nov 2024); use the slicers to explore others.
-- The F003 speed-vs-quality point is a hypothesis; confirming it needs shift- or machine-level data.
+**Future Roadmap**
 
-## 🔮 Next Steps
+- [ ] Introduce production cost and cost-per-unit analysis.
+- [ ] Separate planned and unplanned downtime.
+- [ ] Add machine-level performance monitoring.
+- [ ] Develop production forecasting.
+- [ ] Introduce predictive quality analytics.
 
-- [ ] Add a cost-per-unit layer to put a monetary value on downtime
-- [ ] Split downtime into planned vs unplanned
-- [ ] Add production forecasting
+---
+
+## 👩‍💻 About Me
+
+<div align="center">
+
+### Aditi Paitandy
+
+**Aspiring Data Analyst | Power BI Developer | MCA – Data Science**
+
+MCA in Data Science  
+Alliance University, Bengaluru
+
+I enjoy working with data, building analytical dashboards and transforming complex datasets into meaningful business insights.
+
+**Technical Skills**
+
+`SQL` `Python` `Power BI` `DAX` `Excel` `Power Query` `Pandas` `MySQL` `BigQuery` `LangChain`
+
+**Areas of Interest**
+
+Business Intelligence · Data Analytics · Product Analytics · Generative AI
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-aditipaitandy-181717?style=for-the-badge&logo=github)](https://github.com/aditipaitandy)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/your-profile)
+
+<br/>
+
+*Building practical projects. Learning continuously. Making data useful.*
+
+</div>
 
 ---
 
 <div align="center">
 
-### 👩‍💻 Aditi Paitandy
-MCA (Data Science) · Data Analyst
+**Thank you for exploring this project!**
 
-[![GitHub](https://img.shields.io/badge/GitHub-aditipaitandy-181717?style=for-the-badge&logo=github)](https://github.com/aditipaitandy)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/your-profile)
+If you found this project useful, consider giving the repository a ⭐.
 
-⭐ *If you found this useful, consider starring the repo.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" alt="footer wave"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B1628&height=100&section=footer" width="100%" />
 
 </div>
